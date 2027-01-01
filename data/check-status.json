@@ -1,165 +1,166 @@
 {
-  "lastRun": "2026-11-16",
+  "lastRun": "2027-01-01",
   "apps": {
     "judgeme": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "loox": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "yotpo": {
-      "lastAttempt": "2026-11-16",
-      "ok": true,
-      "confirmed": "2026-11-16"
+      "lastAttempt": "2027-01-01",
+      "ok": false,
+      "confirmed": "2026-11-16",
+      "error": "pricing section not found on the page"
     },
     "klaviyo": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "omnisend": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "shopifyemail": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "recharge": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "seal": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "weglot": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "langify": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "translate": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "okendo": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "stamped": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "mailchimp": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "appstle": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "loop": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "bold": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "langshop": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "transcy": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "hextom": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "smile": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "loyaltylion": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "growave": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "reconvert": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "fbt": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "zipify": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "pagefly": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "gempages": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "shogun": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "pluginseo": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     },
     "searchpie": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
       "confirmed": "2026-11-16"
     },
     "avada": {
-      "lastAttempt": "2026-11-16",
+      "lastAttempt": "2027-01-01",
       "ok": true,
-      "confirmed": "2026-11-16"
+      "confirmed": "2027-01-01"
     }
   }
 }

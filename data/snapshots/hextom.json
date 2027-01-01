@@ -1,6 +1,6 @@
 {
   "url": "https://apps.shopify.com/translate-my-store",
-  "since": "2026-11-08",
+  "since": "2027-01-01",
   "lines": [
     "Choose the plan that best fits your business.",
     "Free",
@@ -16,6 +16,7 @@
     "Basic",
     "$9.99",
     "/ month",
+    "or $99.90/year and save 17%",
     "Everything in Free",
     "Free auto-translate 10 languages",
     "20,000 AI words a month",
@@ -27,6 +28,7 @@
     "7-day free trial",
     "Pro",
     "$19.99",
+    "or $199.90/year and save 17%",
     "Everything in Basic",
     "Free auto-translate 50 languages",
     "75,000 AI words a month",
@@ -37,6 +39,7 @@
     "Migration from a theme, store or app",
     "Business",
     "$49.99",
+    "or $499.90/year and save 17%",
     "Everything in Pro",
     "Free auto-translate 133 languages",
     "250,000 AI words a month",
